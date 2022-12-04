@@ -17,7 +17,7 @@ The tool should now be open and you should be able to create some moves.
 * If you are done with the settings, click on the "Generate" button. This will create a file with your given file name in the given path.
 * Create a new positionable camera with camera2 and open up its .json file. You can also use an already created camera. If you don't know how to edit cameras or where the .json files are, check out the wiki pages of the camera2 mod [here](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki) or check out the guide video for camera2 of Fefeland [here](https://www.youtube.com/watch?v=1ZJFyVqOIrY).
 * In the .json file, go to the "scriptList" part. inside the square brackets write the name of your movement script file with quotation marks. If you want to add multiple movement scripts to a camera, divide them with commas. (The last entry should have no comma after it) In the end it should look something like this. (example has two movement scripts added)
-(Screenshots/AddingScriptsToCamera_Example.png)
+![Example for how the camera .json file should look like](https://github.com/DragonirHD/MovementScriptGenerator/Screenshots/AddingScriptsToCamera_Example.PNG)
 TIP: If you have multiple movement scripts on a camera, they will not play one after another. Instead a random one will play at every new scene load. If you want to chain moves together, check out the [move chaining page](https://github.com/DragonirHD/MovementScriptGenerator/wiki/Move-Chaining)
 * Save your changes of the .json file.
 * go into beat saber and check if the camera moves as it should.
