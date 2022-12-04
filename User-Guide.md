@@ -25,12 +25,12 @@ TIP: If you have multiple movement scripts on a camera, they will not play one a
 * Make sure that the camera is active in the correct scenes. Else it might not move.
 
 ### Tips for working more efficiently with the tool
-* For trying out moves and tweaking the settings, so that it looks the way you want it to, I found that this works best.
-> * Start up beat saber in fpfc mode (on steam, right click beat saber and go to properties. There add fpfc into the launch options. This will launch beat saber in the desktop mode)
-> * Go to the camera2 mod window and create/select the camera you want to add the moves to.
-> * Open up the MovementScriptGenerator tool on a second monitor or over the beat saber window and create a movement script.
-> * connect movement script and camera.
-> * In beat saber, press ctrl + shift + f1 to reload the cameras. This way, the camera should start doing the move you created.
-> * If you now want to change up the move, just switch back to the MovementScriptGenerator tool and change the settings.
-> * Hit generate again. If you haven't changed the file name, it will overwrite the old file. This way you don't have to connect camera and movement script again.
-> * Go back into beat saber and reload the cameras again. The camera now should use the new settings.
+For trying out moves and tweaking the settings, so that it looks the way you want it to, I found that this works best:
+* Start up beat saber in fpfc mode (on steam, right click beat saber and go to properties. There add fpfc into the launch options. This will launch beat saber in the desktop mode)
+* Go to the camera2 mod window and create/select the camera you want to add the moves to.
+* Open up the MovementScriptGenerator tool on a second monitor or over the beat saber window and create a movement script.
+* connect movement script and camera.
+* In beat saber, press ctrl + shift + f1 to reload the cameras. This way, the camera should start doing the move you created.
+* If you now want to change up the move, just switch back to the MovementScriptGenerator tool and change the settings.
+* Hit generate again. If you haven't changed the file name, it will overwrite the old file. This way you don't have to connect camera and movement script again.
+* Go back into beat saber and reload the cameras again. The camera now should use the new settings.
