@@ -1,4 +1,29 @@
 # Elements
 Here you will find descriptions of all the elements, that are currently usable, as well as explanations to all their settings. The explanations to the settings can also be found in the tool itself, by hovering over the labels/names of the settings.
+
 ## Move Elements
+There are currently two supported move elements.
+Move elements are here to make camera movements, which would otherwise be very difficult to make by hand, fast and easy to create.
+Each move element comes with a bunch of settings which can be tweaked to create tons of variations.
+Explanations to each setting can be found in the tool itself, by hovering over the label/the name of the setting.
+
+### Circle
+Creates a camera move, where the camera will circle around the player/avatar.
+Can be edited to make moves where the camera will only complete a certain percentage/Sector of the circle.
+
+#### Showcase
+![](Showcase/circle.gif)
+
+### Spiral
+The camera will move on a straight line towards or away from the player/avatar.
+It can turn around its own axis multiple times on this path, creating a spiralling/corkscrew-like movement.
+This move can be placed everywhere around the player/avatar in the shape of a dome.
+
+#### Showcase
+![](Showcase/spiral.gif)
+
 ## Other Elements
+This category is for elements, that don't create camera movement themselves, but are used in tandem with move elements to augment them or do other things.
+
+### Repeat
+The repeat element allows you to repeat elements of a given range. Very useful if you have a set of camera moves that you want to use on multiple occasions.
