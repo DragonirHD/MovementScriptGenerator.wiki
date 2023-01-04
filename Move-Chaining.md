@@ -1,7 +1,5 @@
-# Move Chaining
-Describes the action of having multiple moves in succession. Useful for creating movement for whole songs or to bring more variation into a repeating pattern.
-
-It is currently only possible to chain moves by using the "Add to existing script" toggle.
+# Chaining
+Describes the action of having multiple camera moves in succession. Useful for creating movement for whole songs or to bring more variation into a repeating pattern.
 
 ## Explanation
 Firstly create a movement script with a move in it.
