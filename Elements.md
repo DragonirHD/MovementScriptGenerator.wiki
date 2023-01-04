@@ -12,7 +12,7 @@ Creates a camera move, where the camera will circle around the player/avatar.
 Can be edited to make moves where the camera will only complete a certain percentage/Sector of the circle.
 
 #### Showcase
-![](Showcase/circle.gif)
+![Showcase of the circle move ingame](https://github.com/DragonirHD/MovementScriptGenerator/blob/master/Showcase/circle.gif)
 
 ### Spiral
 The camera will move on a straight line towards or away from the player/avatar.
@@ -21,6 +21,7 @@ This move can be placed everywhere around the player/avatar in the shape of a do
 
 #### Showcase
 ![](Showcase/spiral.gif)
+![Showcase of the spiral move ingame](https://github.com/DragonirHD/MovementScriptGenerator/blob/master/Showcase/spiral.gif)
 
 ## Other Elements
 This category is for elements, that don't create camera movement themselves, but are used in tandem with move elements to augment them or do other things.
