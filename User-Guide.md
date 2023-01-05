@@ -1,15 +1,15 @@
 # User Guide
 Contains useful information and explanation on how to use the tool.
 
-### Installing and using the tool
+## Installing and using the tool
 Quick explanation on how to install the tool and start creating:
 
 * Download the zip file of the newest version of the tool in the [releases](https://github.com/DragonirHD/MovementScriptGenerator/releases) page
 * unpack the zip folder and start up the tool by opening the MovementScriptGenerator.exe file.
 
-The tool should now be open and you should be able to create some moves.
+The tool should now be open and you should be able to create some camera moves
 
-#### Creating your first move
+### Creating your first movement script
 * check the path at the bottom of the window. The movement scripts will be created in this path. Make sure that this path exists on your computer. If not, edit this setting so that it points to the correct directory.
 * select the type of move you want to create, by clicking on the first box with the label "Move Type" next to it.
 * define a file name for your movement script in the box with the label "File Name" next to it.
