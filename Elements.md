@@ -1,4 +1,4 @@
-Here you will find descriptions of all the elements, that are currently usable, as well as explanations to all their settings. The explanations to the settings can also be found in the tool itself, by hovering over the labels/names of the settings.
+Here you will find descriptions of all the elements that are currently usable. The explanations to the moves settings can be found in the tool itself, by hovering over the labels/names of the settings.
 
 ## Move Elements
 There are currently two supported move elements.
@@ -16,7 +16,7 @@ Can be edited to make moves where the camera will only complete a certain percen
 ### Spiral
 The camera will move on a straight line towards or away from the player/avatar.
 It can turn around its own axis multiple times on this path, creating a spiralling/corkscrew-like movement.
-This move can be placed everywhere around the player/avatar in the shape of a dome.
+It is also possible to have no spirals, which enables you to have a linear camera move that can even be eased (slower at the start end end of the move).
 
 #### Showcase
 ![](Showcase/spiral.gif)
