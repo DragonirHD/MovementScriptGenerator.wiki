@@ -1,6 +1,3 @@
-# User Guide
-Contains useful information and explanation on how to use the tool.
-
 ## Installing and using the tool
 Quick explanation on how to install the tool and start creating:
 
