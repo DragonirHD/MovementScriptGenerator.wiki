@@ -3,8 +3,9 @@ Quick explanation on how to install the tool and start creating:
 
 * Download the zip file of the newest version of the tool in the [releases](https://github.com/DragonirHD/MovementScriptGenerator/releases) page
 * unpack the zip folder and start up the tool by opening the MovementScriptGenerator.exe file.
-
-The tool should now be open and you should be able to create some camera moves
+* If there's a message from windows titled "Windows protected your PC", click on "show more" and then "Run anyway".
+This happens because Windows doesn't recognise this application and thus can't verify that it is from the original author/creator. To make the application recognisable for Windows, I would have to sign it, which costs around 70$ per year to do. As this is just a small passion project, those costs would be to much currently.
+* The tool should now be open and you should be able to create some camera moves
 
 ### Creating your first movement script
 * check the path at the bottom of the window. The movement scripts will be created in this path. Make sure that this path exists on your computer. If not, edit this setting so that it points to the correct directory.
