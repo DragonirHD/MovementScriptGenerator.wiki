@@ -21,8 +21,6 @@ This happens because Windows doesn't recognise this application and thus can't v
 8. Create a new positionable camera with camera2 and open up its .json file. You can also use an already created camera. The .json files of the cameras should be located in the same place as the movement scripts (see step 6.) just instead of "Camera2\MovementScripts" it should be "Camera2\Cameras". If you don't know how to edit cameras or have trouble finding the .json files, check out the wiki pages of the camera2 mod [here](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki) or check out the guide video for camera2 of Fefeland [here](https://www.youtube.com/watch?v=1ZJFyVqOIrY).
 9. In the .json file, go to the "scriptList" part. inside the square brackets write the name of your movement script file with quotation marks. If you want to add multiple movement scripts to a camera, separate them with commas. (The last entry should have no comma after it) In the end it should look something like this. (example has two movement scripts added)
 ![Example of the cameras .json file](https://github.com/DragonirHD/MovementScriptGenerator/blob/master/Screenshots/AddingScriptsToCamera_Example.PNG)
-
-TIP: If you have multiple movement scripts on a camera, they will not play one after another. Instead a random one will play at every new scene load. If you want to chain moves together, check out the [move chaining page](https://github.com/DragonirHD/MovementScriptGenerator/wiki/Move-Chaining)
 10. Save your changes of the cameras .json file.
 11. go into beat saber and check if the camera moves as it should. (Try reloading the scripts ingame by pressing ctrl + shift + f1)
 12. Make sure that the camera is active in the correct scenes. Else it might not move.
@@ -33,6 +31,11 @@ TIP: If you have multiple movement scripts on a camera, they will not play one a
 4. In the Tool Strip, click on "File" and then on "Save" / "Save As".
 5. Choose where the file should be saved.
 6. Now that the file is saved, you can always load it again by clicking on "File" in the Tool Strip again, then clicking on "Open" and select your file.This will load your chain and all the chain elements into the tool. (The Script settings will currently not be saved with this. They have to be applied each time when starting the tool.)
+
+# Tips
+* All settings and most buttons have a tooltip/description on them, explaining how they work or what they do. To make the tooltips visible, point the mouse cursor on the corresponding labels. (For tooltips of buttons, just point it on the button itself.)
+* If you have multiple movement scripts on a camera, they will not play one after another. Instead a random one will play at every new scene load. If you want multiple camera moves on one camera, just chain them together or add them to an already created script by checking the box with the label "Add to existing Script" in the Script Settings, setting the script name to the already generated script and then generating the script. (Beware that you can't remove any elements from an already generated script. Only adding more elements is currently supported.)
+* You can get a chain elements settings by double clicking it in the Chain Window.
 
 # Deleting the Tool
 Normally you can just delete the folder, in which the .exe file is located. If you also want to delete the user settings, which are some smaller files that have some of your settings saved (window size, last chain edited, etc.), then follow these instructions:
