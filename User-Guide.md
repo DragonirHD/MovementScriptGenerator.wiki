@@ -33,7 +33,7 @@ This happens because Windows doesn't recognise this application and thus can't v
 6. Now that the file is saved, you can always load it again by clicking on "File" in the Tool Strip again, then clicking on "Open" and select your file.This will load your chain and all the chain elements into the tool. (The Script settings will currently not be saved with this. They have to be applied each time when starting the tool.)
 
 # Tips
-* All settings and most buttons have a tooltip/description on them, explaining how they work or what they do. To make the tooltips visible, point the mouse cursor on the corresponding labels. (For tooltips of buttons, just point it on the button itself.)
+* All settings and most buttons have a tooltip/description on them, explaining how they work or what they do. To make the tooltips visible, point the mouse cursor onto the corresponding labels. (For tooltips of buttons, just point it onto the button itself.)
 * If you have multiple movement scripts on a camera, they will not play one after another. Instead a random one will play at every new scene load. If you want multiple camera moves on one camera, just chain them together or add them to an already created script by checking the box with the label "Add to existing Script" in the Script Settings, setting the script name to the already generated script and then generating the script. (Beware that you can't remove any elements from an already generated script. Only adding more elements is currently supported.)
 * You can get a chain elements settings by double clicking it in the Chain Window.
 
