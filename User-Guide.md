@@ -27,9 +27,17 @@ TIP: If you have multiple movement scripts on a camera, they will not play one a
 11. go into beat saber and check if the camera moves as it should. (Try reloading the scripts ingame by pressing ctrl + shift + f1)
 12. Make sure that the camera is active in the correct scenes. Else it might not move.
 
-# Saving A Chain
+# Saving the Project/Chain
 1. Create a chain and add some elements to it.
 3. Give your new chain a name by filling out the field in the Chain Settings that has the label "Name". (Can be left blank)
 4. In the Tool Strip, click on "File" and then on "Save" / "Save As".
 5. Choose where the file should be saved.
-6. Now that the file is saved, you can always load it again by clicking on "File" in the Tool Strip again, then clicking on "Open" and select your file.
+6. Now that the file is saved, you can always load it again by clicking on "File" in the Tool Strip again, then clicking on "Open" and select your file.This will load your chain and all the chain elements into the tool. (The Script settings will currently not be saved with this. They have to be applied each time when starting the tool.)
+
+# Deleting the Tool
+Normally you can just delete the folder, in which the .exe file is located. If you also want to delete the user settings, which are some smaller files that have some of your settings saved (window size, last chain edited, etc.), then follow these instructions:
+1. On your keyboard, press the windows button + r.
+2. Now type "%appdata%" into the dialog that opened and hit enter. This will open up file explorer on a directory called "Roaming".
+3. From here, go back one directory into the "AppData" directory.
+3. Open up the "Local" folder and then inside of it there should be a folder called "MovementScriptGenerator" which you can delete.
+The folder "MovementScriptGenerator" has all the other files inside. By deleting this folder and the folder with the .exe file in it, all the data of this tool will be removed from your device.
