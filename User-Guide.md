@@ -7,7 +7,7 @@ Quick explanation on how to install the tool and start creating:
 This happens because Windows doesn't recognise this application and thus can't verify that it is from the original author/creator. To make the application recognisable for Windows, it would have to be signed, which costs around 70$ per year to do. As this is just a small passion project, those costs would be to much currently.
 * The tool should now be open and you should be able to create some camera moves
 
-#UI Overview
+# UI Overview
 ![Image of the UI with descriptions](https://github.com/DragonirHD/MovementScriptGenerator/blob/master/Screenshots/UI-Overview.PNG)
 
 # Creating your first movement script
