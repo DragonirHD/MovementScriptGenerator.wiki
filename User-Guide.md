@@ -36,6 +36,7 @@ This happens because Windows doesn't recognise this application and thus can't v
 * All settings and most buttons have a tooltip/description on them, explaining how they work or what they do. To make the tooltips visible, point the mouse cursor onto the corresponding labels. (For tooltips of buttons, just point it onto the button itself.)
 * If you have multiple movement scripts on a camera, they will not play one after another. Instead a random one will play at every new scene load. If you want multiple camera moves on one camera, just chain them together or add them to an already created script by checking the box with the label "Add to existing Script" in the Script Settings, setting the script name to the already generated script and then generating the script. (Beware that you can't remove any elements from an already generated script. Only adding more elements is currently supported.)
 * You can get a chain elements settings by double clicking it in the Chain Window.
+* restarting a song can have weird effects on the camera, like starting at a place where it shouldn't be. Instead of restarting, exit the map and start the song again from the menu. This way, the camera should always behave as expected.
 
 # Deleting the Tool
 Normally you can just delete the folder, in which the .exe file is located. If you also want to delete the user settings, which are some smaller files that have some of your settings saved (window size, last chain edited, etc.), then follow these instructions:
